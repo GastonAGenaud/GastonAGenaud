@@ -1,0 +1,7 @@
+<a href="https://gastongenaud.com"><img src="assets/hero.svg" width="100%" alt="Gaston Genaud — Senior SDET   /   QA Lead   /   SRE"></a>
+
+<p align="center">I build tools for testing AI agents and run automated tests on Kubernetes.<br>When I’m away from the terminal, I’m usually behind a camera.</p>
+
+<p align="center"><a href="https://gastongenaud.com">gastongenaud.com</a> &nbsp; · &nbsp; <a href="https://medium.com/@gastongenaud">Medium</a> &nbsp; · &nbsp; <a href="https://poker-planning-ashen.vercel.app">Poker Planning</a></p>
+
+<p align="center"><a href="https://github.com/GastonAGenaud/qa-harness"><img src="assets/qa-harness.svg" width="50%" alt="QA Harness — Guardrails for AI agents in software testing"></a><a href="https://github.com/GastonAGenaud/tv-remote"><img src="assets/tv-remote.svg" width="50%" alt="TV Remote — A retro remote for Samsung TVs"></a><br><a href="https://github.com/GastonAGenaud/playwright-e2e"><img src="assets/playwright-e2e.svg" width="33.33%" alt="Playwright E2E — Browser tests in TypeScript"></a><a href="https://github.com/GastonAGenaud/academy-python-playwright"><img src="assets/academy-python-playwright.svg" width="33.33%" alt="Python Academy — Learn Playwright with Python"></a><a href="https://github.com/GastonAGenaud/api-automation-petstore"><img src="assets/api-automation-petstore.svg" width="33.33%" alt="Petstore API — REST API test automation"></a></p>
