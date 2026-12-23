@@ -1,4 +1,4 @@
-<a href="https://gastongenaud.com"><img src="assets/hero.svg" width="100%" alt="Gaston Genaud — Senior SDET   /   QA Lead   /   SRE"></a>
+<a href="https://gastongenaud.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/signature-3d-still.webp"><img src="assets/signature-3d.webp" width="100%" alt="Gaston Genaud's handwritten signature as a 3D object, rotating among lines of code. Senior SDET, QA Lead, SRE."></picture></a>
 
 <p align="center">I build tools for testing AI agents and run automated tests on Kubernetes.<br>When I’m away from the terminal, I’m usually behind a camera.</p>
 

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Signature 3D</title>
+    <link rel="stylesheet" href="node_modules/@fontsource/inter/latin-400.css" />
+    <link rel="stylesheet" href="node_modules/@fontsource/inter/latin-600.css" />
+    <link rel="stylesheet" href="node_modules/@fontsource/jetbrains-mono/latin-400.css" />
+    <style>
+      body { margin: 0; background: transparent; }
+      #card { position: relative; width: 846px; height: 400px; border-radius: 16px; overflow: hidden; }
+      canvas { display: block; width: 100%; height: 100%; }
+      .label { position: absolute; font: 400 13px "JetBrains Mono", monospace; color: #38bdf8; }
+      #place { top: 26px; left: 32px; }
+      #place::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 9px; border-radius: 50%; background: #10b981; vertical-align: 1px; }
+      #site { top: 26px; right: 32px; color: #94a3b8; }
+      #role::before { content: ""; position: absolute; z-index: -1; inset: -26px -44px -26px -44px; background: radial-gradient(closest-side, #0f172acc 40%, #0f172a00); }
+      #role { position: absolute; z-index: 0; left: 32px; bottom: 26px; font: 600 20px Inter, sans-serif; color: #e2e8f0; }
+    </style>
+    <script type="importmap">
+      { "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+    </script>
+  </head>
+  <body>
+    <div id="card">
+      <canvas></canvas>
+      <span class="label" id="place">Buenos Aires, Argentina</span>
+      <span class="label" id="site">gastongenaud.com</span>
+      <span id="role">Senior SDET · QA Lead · SRE</span>
+    </div>
+    <script type="module">
+      import { createScene } from "./scene.js";
+      const LOOP_MS = 9000;
+      const params = new URLSearchParams(location.search);
+      const card = document.getElementById("card");
+      window.renderAt = await createScene(document.querySelector("canvas"), {
+        width: card.clientWidth,
+        height: card.clientHeight,
+        pixelRatio: devicePixelRatio,
+      });
+      if (!params.has("capture")) {
+        const loop = (now) => {
+          window.renderAt((now % LOOP_MS) / LOOP_MS);
+          requestAnimationFrame(loop);
+        };
+        requestAnimationFrame(loop);
+      }
+      window.ready = true;
+    </script>
+  </body>
+</html>
