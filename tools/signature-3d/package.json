@@ -1,0 +1,15 @@
+{
+  "name": "signature-3d",
+  "private": true,
+  "type": "module",
+  "description": "Renders the rotating 3D signature shown on the GitHub profile",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0"
+  }
+}
